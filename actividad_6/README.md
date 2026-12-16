@@ -2,83 +2,93 @@
 # Actividad 6 - Grafos y búsqueda
 
 ## Datos del integrante
-- Autor: Johann Condor Vargas
+
+- Autor: Johann Condor Vargas.
 - Proyecto: Sistema inteligente de rutas ISIL La Molina.
 - Lenguaje: Java.
 - Algoritmo: BFS (Breadth-First Search).
 
 ## 1. Objetivo
 
-Implementar un grafo que represente un mapa simulado
-del campus de ISIL La Molina, permitiendo encontrar
-rutas desde la entrada o cochera hasta los niveles A-D.
+Implementar un grafo que represente el mapa simulado
+del campus de ISIL La Molina y permita encontrar rutas
+entre sus diferentes ambientes y niveles.
 
 ## 2. Representación del grafo
 
 Se utiliza un grafo no dirigido y sin pesos,
 representado mediante listas de adyacencia.
 
-Los vertices representan los siguientes lugares:
+El grafo contiene 11 vértices y 16 aristas.
+
+### Vértices
 
 - Entrada.
 - Cochera.
+- Bicicletario.
 - Seguridad.
-- Pasillo central.
+- Corredor central.
+- Escaleras.
+- Ascensor.
 - Nivel A.
 - Nivel B.
 - Nivel C.
 - Nivel D.
 
-Las aristas representan las conexiones entre lugares.
+Las aristas representan las conexiones bidireccionales
+entre los diferentes lugares del campus.
 
 ## 3. Algoritmo BFS
 
-BFS realiza una busqueda por niveles utilizando
-una cola FIFO.
+BFS es un algoritmo de búsqueda en anchura que utiliza
+una cola FIFO para recorrer los vértices por niveles.
 
-El algoritmo permite encontrar una ruta con el
-menor numero de conexiones entre dos vertices.
+Se utiliza un conjunto de nodos visitados para evitar
+repeticiones y un mapa de predecesores para reconstruir
+la ruta encontrada.
 
-Se utiliza un conjunto de nodos visitados para
-evitar repeticiones y un mapa de predecesores
-para reconstruir la ruta encontrada.
+BFS permite encontrar una ruta con el menor número
+de conexiones en un grafo sin pesos.
 
 ## 4. Funcionalidades
 
-- Mostrar las conexiones del campus.
-- Seleccionar un punto de origen.
-- Seleccionar un punto de destino.
-- Buscar rutas mediante BFS.
-- Mostrar el numero de conexiones.
+- Visualizar las conexiones del campus.
+- Seleccionar el origen y destino.
+- Encontrar rutas mediante BFS.
+- Mostrar el número de conexiones.
 - Validar las opciones ingresadas.
-- Repetir busquedas mediante un menu interactivo.
+- Realizar múltiples búsquedas.
+- Salir del programa.
 
-## 5. Resultado obtenido
+## 5. Prueba de funcionamiento
 
-Origen: Cochera.
+Origen: Bicicletario.
 
 Destino: Nivel D.
 
-Ruta encontrada:
+Ruta obtenida:
 
-Cochera -> Seguridad -> Pasillo central -> Nivel D
+Bicicletario -> Seguridad -> Corredor central
+-> Escaleras -> Nivel D
 
-Numero de conexiones: 3.
+Número de conexiones: 4.
 
-## 6. Complejidad algoritmica
+Resultado: ejecución exitosa.
+
+## 6. Complejidad algorítmica
 
 - Complejidad temporal: O(V + E).
 - Complejidad espacial auxiliar: O(V).
 
-Donde V representa los vertices y E las aristas.
+V representa los vértices y E las aristas.
 
 ## 7. Archivos desarrollados
 
-- Grafo.java: estructura del grafo y algoritmo BFS.
-- Main.java: menu interactivo y ejecucion del sistema.
-- README.md: documentacion tecnica.
+- Grafo.java: representación del grafo y algoritmo BFS.
+- Main.java: conexiones y menú interactivo.
+- README.md: documentación técnica.
 
-## 8. Instrucciones de ejecucion
+## 8. Instrucciones de ejecución
 
 Compilar:
 
@@ -88,11 +98,16 @@ Ejecutar:
 
     java Main
 
-## 9. Conclusion
+## 9. Conclusión
 
-La implementacion del grafo y del algoritmo BFS
-permite encontrar rutas con el menor numero de
-conexiones dentro del mapa simulado de ISIL La Molina,
-facilitando la orientacion y apoyando la toma
-de decisiones dentro del proyecto grupal.
+La implementación de grafos y BFS permite encontrar
+rutas con el menor número de conexiones, facilitando
+la orientación dentro del campus simulado de ISIL
+La Molina.
 
+El modelo incorpora la entrada, cochera, bicicletario,
+seguridad, corredor central, escaleras, ascensor y
+los niveles A-D para apoyar la solución grupal.
+
+Las conexiones representan una simulación académica
+y no un plano oficial del campus.

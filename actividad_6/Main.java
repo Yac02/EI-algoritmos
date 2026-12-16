@@ -9,26 +9,40 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         Grafo grafo = new Grafo();
 
-        // Mapa simulado de ISIL La Molina
-        grafo.agregarArista("Entrada", "Cochera");
-        grafo.agregarArista("Entrada", "Seguridad");
-        grafo.agregarArista("Cochera", "Seguridad");
-        grafo.agregarArista("Seguridad", "Pasillo central");
-        grafo.agregarArista("Pasillo central", "Nivel A");
-        grafo.agregarArista("Pasillo central", "Nivel B");
-        grafo.agregarArista("Pasillo central", "Nivel C");
-        grafo.agregarArista("Pasillo central", "Nivel D");
+       // Mapa simulado de ISIL La Molina
+grafo.agregarArista("Entrada", "Seguridad");
+grafo.agregarArista("Entrada", "Corredor central");
+grafo.agregarArista("Cochera", "Seguridad");
+grafo.agregarArista("Bicicletario", "Seguridad");
+grafo.agregarArista("Seguridad", "Corredor central");
 
-        String[] lugares = {
-            "Entrada",
-            "Cochera",
-            "Seguridad",
-            "Pasillo central",
-            "Nivel A",
-            "Nivel B",
-            "Nivel C",
-            "Nivel D"
-        };
+grafo.agregarArista("Corredor central", "Escaleras");
+grafo.agregarArista("Corredor central", "Ascensor");
+grafo.agregarArista("Corredor central", "Nivel B");
+
+grafo.agregarArista("Escaleras", "Nivel A");
+grafo.agregarArista("Escaleras", "Nivel B");
+grafo.agregarArista("Escaleras", "Nivel C");
+grafo.agregarArista("Escaleras", "Nivel D");
+
+grafo.agregarArista("Ascensor", "Nivel A");
+grafo.agregarArista("Ascensor", "Nivel B");
+grafo.agregarArista("Ascensor", "Nivel C");
+grafo.agregarArista("Ascensor", "Nivel D");
+
+String[] lugares = {
+    "Entrada",
+    "Cochera",
+    "Bicicletario",
+    "Seguridad",
+    "Corredor central",
+    "Escaleras",
+    "Ascensor",
+    "Nivel A",
+    "Nivel B",
+    "Nivel C",
+    "Nivel D"
+};
 
         int opcion;
 
